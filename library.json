@@ -1,0 +1,17 @@
+{
+  "album": "Badalona's Legends",
+  "subtitle": "El último himno",
+  "artist": "squallcorazondeleon",
+  "tracks": [
+    {"title": "Qué rico en la boca", "src": "songs/01-que-rico-en-la-boca.mp3", "duration": 141.24},
+    {"title": "Bob Pop", "src": "songs/02-bob-pop.mp3", "duration": 241.2},
+    {"title": "Una parola, 6 emozioni", "src": "songs/03-una-parola-6-emozioni.mp3", "duration": 408.02},
+    {"title": "Gio, mariconazo", "src": "songs/04-gio-mariconazo.mp3", "duration": 213.62},
+    {"title": "Hasta el amanecer (Camavinga & Chips Ahoy)", "src": "songs/05-hasta-el-amanecer.mp3", "duration": 229.99},
+    {"title": "KINI – Medio metro, mucho ego", "src": "songs/06-kini-medio-metro-mucho-ego.mp3", "duration": 255.62},
+    {"title": "Fimosis King – Ay, que reine el Betis", "src": "songs/07-fimosis-king-ay-que-reine-el-betis.mp3", "duration": 290.04},
+    {"title": "ARESPRO – El mecánico de las veinte leyendas", "src": "songs/08-arespro-el-mecanico-de-las-veinte-leyendas.mp3", "duration": 229.58},
+    {"title": "Las alas de la amistad", "src": "songs/09-las-alas-de-la-amistad.mp3", "duration": 178.56},
+    {"title": "El último himno", "src": "songs/10-el-ultimo-himno.mp3", "duration": 359.95}
+  ]
+}
